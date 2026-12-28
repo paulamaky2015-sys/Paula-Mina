@@ -1,2 +1,0 @@
-# Paula-Mina
-Family members
